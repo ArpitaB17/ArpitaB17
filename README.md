@@ -1,52 +1,53 @@
-<img src="assets/header.svg" width="100%" alt="Arpita Belsare. Full-stack web, machine learning and Java. Nagpur, open to pan-India.">
+<img src="assets/header.svg" width="100%" alt="Arpita Belsare: full-stack, machine learning, Java and DSA">
+<img src="assets/tagline.svg" width="100%" alt="I turn scary problems into working software">
 
-<img src="assets/training.svg" width="100%" alt="Terminal animation: training on Java, C++, Python, web and ML skills, target Software Engineer">
+<p align="center"><a href="https://linkedin.com/in/arpita-belsare"><img src="https://img.shields.io/badge/LINKEDIN-4c1d95?style=for-the-badge" alt="LinkedIn"></a> <a href="mailto:arpitabelsare17@gmail.com"><img src="https://img.shields.io/badge/EMAIL-7c2d12?style=for-the-badge" alt="Email"></a></p>
 
-<img src="assets/h01.svg" width="100%" alt="What I Do">
-`// three layers, one network`
+<img src="assets/h1.svg" width="100%" alt="About me">
 
-<img src="assets/cards.svg" width="100%" alt="Full-stack web, machine learning and computer science foundations">
+Final-year B.Tech Computer Science and Engineering student at G H Raisoni College of Engineering and Management, Nagpur (9.38 CGPA, class of 2027). I enjoy building full-stack and machine learning projects that solve real problems.
 
-I'm a final-year **B.Tech Computer Science and Engineering** student at G H Raisoni College of Engineering and Management, Nagpur (**9.38 CGPA**, class of 2027). I like building software that solves real problems, and I'm looking for a **Software Engineer** role.
+```yaml
+name: Arpita Belsare
+interests: [full-stack web, machine learning, Java, DSA]
+location: Nagpur, open to pan-India
+looking_for: [Software Engineer]
+```
 
-<img src="assets/h02.svg" width="100%" alt="Signature Work">
-`// model outputs`
+<img src="assets/h2.svg" width="100%" alt="Projects">
 
-<img src="assets/pipeline.svg" width="100%" alt="Food allergen pipeline: label, OCR, NLP, XGBoost, safer choice">
+### Food Allergen Detection and Recommendation
+**Machine learning group project**
 
-<table>
-<tr>
-<td width="33%" valign="top">
+† Reads product labels with OCR and NLP<br>
+† Classifies text to flag potential allergens<br>
+† Recommends safer alternatives<br>
 
-### 🧬 Food Allergen Detector
-Reads product labels with OCR and NLP, flags potential allergens and recommends safer alternatives.
+`Label › OCR › NLP › XGBoost › Safer choice`
 
-`Python` `ML` `NLP` `OCR` `XGBoost`
+### Sakhi
+**Online Bachat Gat platform for self-help groups**
 
-</td>
-<td width="33%" valign="top">
+† Income tracking and loan management<br>
+† Chat management and chatbot<br>
+† E-commerce module<br>
 
-### 🤝 Sakhi
-Online Bachat Gat platform for self-help groups: income tracking, loans, chat, chatbot and e-commerce.
+`HTML/CSS/JS › PHP › MySQL`
 
-`PHP` `MySQL` `JavaScript`
+<a href="https://github.com/ArpitaB17/Sakhi"><img src="https://img.shields.io/badge/🕯_Open_the_file-2e1065?style=for-the-badge" alt="Open Sakhi"></a>
 
-</td>
-<td width="33%" valign="top">
+### Traffic Violation Management System
+**Mobile-based traffic enforcement**
 
-### 🚦 Traffic Violation System
-Mobile-based system to record violations, generate digital challans and keep vehicle records.
+† Records violations and generates digital challans<br>
+† Maintains vehicle records in one database<br>
+† Reduces manual paperwork<br>
 
-`Java` `MySQL` `JavaScript`
+`Violation › Record › Digital challan › Database`
 
-</td>
-</tr>
-</table>
+<a href="https://github.com/ArpitaB17/smart-traffic-system"><img src="https://img.shields.io/badge/🕯_Open_the_file-2e1065?style=for-the-badge" alt="Open smart-traffic-system"></a>
 
-[View all repositories →](https://github.com/ArpitaB17?tab=repositories)
-
-<img src="assets/h03.svg" width="100%" alt="Stack">
-`// training toolkit`
+<img src="assets/h3.svg" width="100%" alt="Tech stack">
 
 <table>
 <tr><th>Area</th><th>Tools</th></tr>
@@ -54,34 +55,30 @@ Mobile-based system to record violations, generate digital challans and keep veh
 <tr><td>Frontend</td><td><img src="https://skillicons.dev/icons?i=react&theme=light" alt="React"></td></tr>
 <tr><td>Backend &amp; data</td><td><img src="https://skillicons.dev/icons?i=nodejs,mysql,mongodb&theme=light" alt="Node.js, MySQL, MongoDB"></td></tr>
 <tr><td>AI / ML</td><td><code>NLP</code> <code>OCR</code> <code>XGBoost</code></td></tr>
-<tr><td>Tools</td><td><img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=light" alt="Git, GitHub, VS Code, Figma"> <br> <code>Power BI</code> <code>Claude</code></td></tr>
+<tr><td>Tools</td><td><img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=light" alt="Git, GitHub, VS Code, Figma"><br><code>Power BI</code> <code>Claude</code></td></tr>
 </table>
 
-<img src="assets/h04.svg" width="100%" alt="Experience and Achievements">
-`// training history`
+<img src="assets/h4.svg" width="100%" alt="Experience and achievements">
 
-- **Software Development Intern, SkillCraft Technology (2026):** built responsive web apps with React.js.
-- **Application Development Intern, ITNetworkZ, Nagpur (2023):** built Java web modules with Servlets, JSP and MySQL, reducing response time by 25%.
-- 🏆 **Winner**, Inter College Project Competition (25+ teams)
-- 🥈 **Runner-up**, IdeaForge Project Competition (20+ teams)
-- 📜 Co-authored a paper presented at the MSBTE National Level Research Paper Presentation Competition
-- 🎓 AI Powered Full Stack Development (HCL), GenAI Powered Data Analytics (TATA) and Operations (Goldman Sachs) job simulations
-- 👑 President, College Student's Organization and Association (COSA), and GeeksForGeeks Student Chapter volunteer
+**Internships**<br>
+† SkillCraft Technology, Software Development Intern (2026): responsive React.js web apps<br>
+† ITNetworkZ, Application Development Intern (2023): Java, JSP and MySQL modules, 25% faster response time
 
-<img src="assets/h05.svg" width="100%" alt="Activity">
-`// a snake traversing my contribution graph`
+**Trophies**<br>
+🏆 Winner, Inter College Project Competition (25+ teams)<br>
+🥈 Runner-up, IdeaForge Project Competition (20+ teams)<br>
+📜 Co-authored a paper presented at the MSBTE National Level Research Paper Presentation Competition
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArpitaB17/ArpitaB17/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/ArpitaB17/ArpitaB17/output/snake.svg" width="100%" alt="Snake eating my contribution graph">
-</picture>
+**Certifications and roles**<br>
+† AI Powered Full Stack Development (HCL)<br>
+† GenAI Powered Data Analytics (TATA) and Operations (Goldman Sachs) job simulations<br>
+† President, College Student's Organization and Association (COSA)<br>
+† Volunteer, GeeksForGeeks Student Chapter
 
-<img src="assets/h06.svg" width="100%" alt="Connect">
-`// open a connection`
+<img src="assets/h5.svg" width="100%" alt="Contributions">
 
-<p align="center">
-<a href="https://linkedin.com/in/arpita-belsare"><img src="https://img.shields.io/badge/LinkedIn-4f46e5?style=for-the-badge" alt="LinkedIn"></a>
-<a href="mailto:arpitabelsare17@gmail.com"><img src="https://img.shields.io/badge/Email-0e7490?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+<img src="https://raw.githubusercontent.com/ArpitaB17/ArpitaB17/output/ghost.svg" width="100%" alt="A ghost haunting my contribution graph">
 
-<p align="center"><sub>© 2026 Arpita Belsare · trained on code and curiosity</sub></p>
+<img src="assets/h6.svg" width="100%" alt="Connect">
+
+<p align="center"><b>Have a role, an idea or a stubborn bug? <a href="mailto:arpitabelsare17@gmail.com">Email me</a> 🦇</b></p>

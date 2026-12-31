@@ -2,14 +2,14 @@
 
 <img src="assets/training.svg" width="100%" alt="Terminal animation: training on Java, C++, Python, web and ML skills, target Software Engineer">
 
-## 🧠 01 · What I Do
+<img src="assets/h01.svg" width="100%" alt="What I Do">
 `// three layers, one network`
 
 <img src="assets/cards.svg" width="100%" alt="Full-stack web, machine learning and computer science foundations">
 
 I'm a final-year **B.Tech Computer Science and Engineering** student at G H Raisoni College of Engineering and Management, Nagpur (**9.38 CGPA**, class of 2027). I like building software that solves real problems, and I'm looking for a **Software Engineer** role.
 
-## 🧠 02 · Signature Work
+<img src="assets/h02.svg" width="100%" alt="Signature Work">
 `// model outputs`
 
 <img src="assets/pipeline.svg" width="100%" alt="Food allergen pipeline: label, OCR, NLP, XGBoost, safer choice">
@@ -45,7 +45,7 @@ Mobile-based system to record violations, generate digital challans and keep veh
 
 [View all repositories →](https://github.com/ArpitaB17?tab=repositories)
 
-## 🛠️ 03 · Stack
+<img src="assets/h03.svg" width="100%" alt="Stack">
 `// training toolkit`
 
 <table>
@@ -57,7 +57,7 @@ Mobile-based system to record violations, generate digital challans and keep veh
 <tr><td>Tools</td><td><img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=light" alt="Git, GitHub, VS Code, Figma"> <br> <code>Power BI</code> <code>Claude</code></td></tr>
 </table>
 
-## 📈 04 · Experience and Achievements
+<img src="assets/h04.svg" width="100%" alt="Experience and Achievements">
 `// training history`
 
 - **Software Development Intern, SkillCraft Technology (2026):** built responsive web apps with React.js.
@@ -68,7 +68,7 @@ Mobile-based system to record violations, generate digital challans and keep veh
 - 🎓 AI Powered Full Stack Development (HCL), GenAI Powered Data Analytics (TATA) and Operations (Goldman Sachs) job simulations
 - 👑 President, College Student's Organization and Association (COSA), and GeeksForGeeks Student Chapter volunteer
 
-## 📊 05 · Activity
+<img src="assets/h05.svg" width="100%" alt="Activity">
 `// a snake traversing my contribution graph`
 
 <picture>
@@ -76,7 +76,7 @@ Mobile-based system to record violations, generate digital challans and keep veh
   <img src="https://raw.githubusercontent.com/ArpitaB17/ArpitaB17/output/snake.svg" width="100%" alt="Snake eating my contribution graph">
 </picture>
 
-## 📡 06 · Connect
+<img src="assets/h06.svg" width="100%" alt="Connect">
 `// open a connection`
 
 <p align="center">

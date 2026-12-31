@@ -1,5 +1,7 @@
 <img src="assets/header.svg" width="100%" alt="Arpita Belsare. Full-stack web, machine learning and Java. Nagpur, open to pan-India.">
 
+<img src="assets/training.svg" width="100%" alt="Terminal animation: training on Java, C++, Python, web and ML skills, target Software Engineer">
+
 ## 🧠 01 · What I Do
 `// three layers, one network`
 
@@ -9,6 +11,8 @@ I'm a final-year **B.Tech Computer Science and Engineering** student at G H Rais
 
 ## 🧠 02 · Signature Work
 `// model outputs`
+
+<img src="assets/pipeline.svg" width="100%" alt="Food allergen pipeline: label, OCR, NLP, XGBoost, safer choice">
 
 <table>
 <tr>
